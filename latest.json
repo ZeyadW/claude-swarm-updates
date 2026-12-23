@@ -1,12 +1,12 @@
 {
-  "tag_name": "v1.125.92",
-  "name": "Claude Swarm IDE v1.125.92",
-  "html_url": "https://github.com/ZeyadW/claude-swarm-updates/releases/tag/v1.125.92",
-  "published_at": "2026-12-19T00:40:24.548Z",
+  "tag_name": "v1.125.93",
+  "name": "Claude Swarm IDE v1.125.93",
+  "html_url": "https://github.com/ZeyadW/claude-swarm-updates/releases/tag/v1.125.93",
+  "published_at": "2026-12-23T01:10:14.633Z",
   "assets": [
     {
       "name": "ClaudeSwarmIDE-darwin-arm64.dmg",
-      "browser_download_url": "https://github.com/ZeyadW/claude-swarm-updates/releases/download/v1.125.92/ClaudeSwarmIDE-darwin-arm64.dmg"
+      "browser_download_url": "https://github.com/ZeyadW/claude-swarm-updates/releases/download/v1.125.93/ClaudeSwarmIDE-darwin-arm64.dmg"
     }
   ]
 }
